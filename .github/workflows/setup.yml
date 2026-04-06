@@ -1,0 +1,31 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    # !! DO NOT CHANGE — required branches for CI/CD trigger !!
+    branches: [main]
+  pull_request:
+    # !! DO NOT CHANGE — required branches for CI/CD trigger !!
+    branches: [main]
+    
+jobs:
+  build:    
+    runs-on: ubuntu-latest
+
+    steps:
+       
+    - name: Print working directory
+      run: pwd
+    
+    - name: list files
+      run: ls 
+    
+    - name: Make sample-folder
+      run: mkdir sample-folder
+
+    - name: Create sample file
+      run: touch sample-folder/sample-file.txt
+    
+    - name: List files in sample-folder
+      run: ls sample-folder
+     
